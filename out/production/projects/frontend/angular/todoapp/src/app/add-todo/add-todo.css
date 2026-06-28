@@ -1,0 +1,17 @@
+.add-todo{
+    display: flex;
+    flex-direction: column  ;
+    justify-content: center;
+}
+input {
+  width: 100%;
+  max-width: 400px;  /* caps at 400px even if screen is wider */
+  margin: 10px;
+  text-align: center;
+}
+button{
+    width: 100%;
+    max-width: 300px;
+    margin: 10px;
+    text-align: center;
+}

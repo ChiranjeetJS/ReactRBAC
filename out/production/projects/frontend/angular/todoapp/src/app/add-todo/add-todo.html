@@ -1,0 +1,12 @@
+<div class="add-todo">
+    <h4>Add Todo</h4>
+    <form [formGroup] = "todoForm" (ngSubmit) = "addData()">
+    <input type="text" formControlName="topic" placeholder="topic"> 
+    <input type="text" formControlName="description" placeholder="description"> 
+    <button type="submit" >Add</button>
+    </form>
+    <div *ngFor=" let todo of todoList">
+      <span>{{todo.topic}}</span>
+      <span>{{todo.description}}</span>
+    </div>
+</div>

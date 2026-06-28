@@ -1,0 +1,143 @@
+.login-option{
+  display: flex;
+  flex-direction: row;
+  margin: 5px;
+  justify-content: center;  
+}
+
+.login-option button{
+  
+  height: 40px;
+  width:80px;
+  padding: 5px;
+  margin:10px;
+  border: 1px solid;
+  border-radius: 10px;
+}
+
+.title{
+  text-align: center;
+}
+.form-comp{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f0f4f8;
+}
+.login-comp{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+.register-comp{
+  display: flex;
+ flex-direction: column;
+ align-items: center;
+
+}
+input{
+  margin: 5px;
+  width:300px;
+  height:40px;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 10px;
+}
+.login-comp button{
+    height: 40px;
+    width: 100px;
+    padding: 5px;
+    border: 1 px solid;
+    border-radius: 5px;
+     margin-top: 10px;
+    border: 1 px solid #cbd5e1;
+    border-radius: 10px;
+}
+.register-comp button{
+    height: 40px;
+    width: 100px;
+    padding: 5px;
+    margin: 10px;
+    margin-top: 10px;
+    border: 1 px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+.nav-div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: rgb(0, 102, 255);
+  height:60px;
+}
+.nav-div button{
+  margin: 10px;
+  height: 40px;
+  width: 200px;
+  border: 1 px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: rgb(5, 161, 228);
+  cursor:grab;
+}
+.nav-div li{
+  list-style: none;
+}
+.view-scheme{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background-color: #c7f5ae;
+
+}
+.schemes-div{
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+  gap:5px;
+  margin-top: 10px;
+}
+.schemes-div button{
+  height: 40px;
+  width:80px;
+  border: 1px solid;
+  border-radius: 10px;
+  background-color: #6ef028;
+}
+.apply-form{
+ display: flex;
+ flex-direction: column;  
+ align-items: center;
+ background-color: #c7f5ae;
+}
+.apply-form input{
+  margin:5px;
+  padding:5px;
+  width:400px;
+  height:50px;
+  border: 1px solid;
+  border-radius: 10px;
+  text-align: center;
+}
+.apply-form button{
+  margin:10px;
+  height: 40px;
+  width: 100px;
+  border: 1px solid;
+  border-radius: 10px;
+}
+.view-status{
+  display: flex;
+  flex-direction: column;
+  margin:30px;
+  margin: auto;
+  padding: auto;
+  width:500px;
+  height:300px;
+  border:1px solid;
+  border-radius: 10px;
+  align-items: center;
+}
+.view-status h3{
+  text-align: center;
+  margin: auto;
+}

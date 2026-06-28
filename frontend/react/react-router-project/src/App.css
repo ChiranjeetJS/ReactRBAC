@@ -1,0 +1,16 @@
+.navbar-div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: rgb(51, 80, 240);
+}
+li{
+  display: inline;
+  margin: 10px;
+  text-decoration: none
+  
+}
+.link{
+  text-decoration: none;
+  color: rgb(66, 242, 242);
+}
